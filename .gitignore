@@ -1,0 +1,6 @@
+# Ignore everything except .gitignore and .obsidian/plugins
+*
+!.gitignore
+!.obsidian/
+!.obsidian/plugins/
+!.obsidian/plugins/**

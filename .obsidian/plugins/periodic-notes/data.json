@@ -1,0 +1,35 @@
+{
+  "showGettingStartedBanner": true,
+  "hasMigratedDailyNoteSettings": true,
+  "hasMigratedWeeklyNoteSettings": false,
+  "daily": {
+    "format": "YYYY-MM-DD",
+    "folder": "01_Journal/Daily",
+    "template": "90_System/Templates/T_Daily.md",
+    "enabled": true
+  },
+  "weekly": {
+    "format": "",
+    "template": "90_System/Templates/T_Weekly.md",
+    "folder": "01_Journal/Weekly",
+    "enabled": true
+  },
+  "monthly": {
+    "format": "",
+    "template": "90_System/Templates/T_Monthly.md",
+    "folder": "01_Journal/Monthly",
+    "enabled": true
+  },
+  "quarterly": {
+    "format": "",
+    "template": "90_System/Templates/T_Quarterly.md",
+    "folder": "01_Journal/Quarterly",
+    "enabled": true
+  },
+  "yearly": {
+    "format": "",
+    "template": "90_System/Templates/T_Yearly.md",
+    "folder": "01_Journal/Yearly",
+    "enabled": true
+  }
+}
