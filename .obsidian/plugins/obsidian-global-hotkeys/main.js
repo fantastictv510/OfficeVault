@@ -58,7 +58,7 @@ class GlobalHotkeysPlugin extends obsidian.Plugin {
                             command.callback();
                         // only activate Obsidian if visibility hasn't changed
                         const isHidden = !win.isFocused() || !win.isVisible();
-                        if (wasHidden && isHidden)
+                        if (wasHidden && isHidden && !command.noActivate)
                             remote.getCurrentWindow().show(); // Activate obsidian
                     });
                 }
