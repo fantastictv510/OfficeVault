@@ -8,7 +8,7 @@
   "startHour": 6,
   "timelineDateFormat": "YYYY-MM-DD",
   "centerNeedle": true,
-  "plannerHeading": "Day planner",
+  "plannerHeading": "🪧 Day Planner",
   "plannerHeadingLevel": 2,
   "timelineColored": false,
   "timelineStartColor": "#006466",
